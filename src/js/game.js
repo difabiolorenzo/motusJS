@@ -18,7 +18,7 @@ function initVariables() {
 
 function setDefaultVariables() {
     game = {
-        version: "2.6.3",
+        version: "2.6.4",
         displayed_grid_type: "letter_grid", // "number_grid"
         displayed_page: "main_menu",
         

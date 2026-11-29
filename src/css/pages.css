@@ -156,12 +156,22 @@ img#logo {
   border-color: white;
 }
 
-#version {
+#version_line {
   color: white;
   padding: 0.75rem;
   font-weight: bold;
   font-size: larger;
 }
+
+/* Lien discret vers la nouvelle adresse (MOUST) */
+#moust_link {
+  color: inherit;
+  opacity: 0.7;
+  font-size: 0.75em;
+  font-weight: normal;
+}
+
+#moust_link:hover, #moust_link:focus-visible { opacity: 1; }
 
 /* Téléphone à la verticale : boutons du menu sur presque toute la largeur */
 @media (max-width: 480px) {
@@ -183,7 +193,7 @@ img#logo {
 
   div#main_menu_content { grid-column: 2; grid-row: 1 / -1; gap: 0.6rem; padding: 0.5rem 1rem; }
 
-  #version { grid-column: 1; grid-row: 2; }
+  #version_line { grid-column: 1; grid-row: 2; }
 
   .button.menu_button, .menu_word_length, .menu_secondary { width: min(44vw, 24rem); }
 

@@ -1,5 +1,7 @@
 # motusJS
 
+> **MotusJS devient MOUST** et déménage : https://difabiolorenzo.github.io/moust/ (code : https://github.com/difabiolorenzo/moust). Ce dépôt n'évolue plus. Pour garder vos réglages, exportez-les ici (Paramètres > Exporter) puis importez le fichier dans MOUST.
+
 Le fameux jeu Motus de FranceTélévision en JavaScript
 
 Ce projet est à but pédagogique. Tout les droits sont résérvés à FranceTV.
